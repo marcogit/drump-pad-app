@@ -143,22 +143,22 @@ export const TECHNO_PADS: PadConfig[] = [
 ];
 
 export const NUMETAL_PADS: PadConfig[] = [
-  { id: 'pad1', keyLabel: '1', name: 'Drop Bass', source: require('../../assets/sounds/numetal/nm_sub_bass.wav') },
-  { id: 'pad2', keyLabel: '2', name: 'Rewind FX', source: require('../../assets/sounds/numetal/nm_rewind_fx.wav') },
-  { id: 'pad3', keyLabel: '3', name: 'Glitch FX', source: require('../../assets/sounds/numetal/nm_glitch.wav') },
-  { id: 'pad4', keyLabel: '4', name: 'Dark Pad', source: require('../../assets/sounds/numetal/nm_dark_pad.wav') },
-  { id: 'pad5', keyLabel: 'Q', name: 'Drop D Chug', source: require('../../assets/sounds/numetal/nm_drop_riff.wav') },
-  { id: 'pad6', keyLabel: 'W', name: 'Power Chord', source: require('../../assets/sounds/numetal/nm_power_chord.wav') },
-  { id: 'pad7', keyLabel: 'E', name: 'Nu Piano', source: require('../../assets/sounds/numetal/nm_piano.wav') },
-  { id: 'pad8', keyLabel: 'R', name: 'Nu Synth', source: require('../../assets/sounds/numetal/nm_synth_lead.wav') },
-  { id: 'pad9', keyLabel: 'A', name: 'Rack Tom', source: require('../../assets/sounds/numetal/nm_tom.wav') },
+  { id: 'pad1', keyLabel: '1', name: 'Piano Motif', source: require('../../assets/sounds/numetal/nm_piano_motif.wav') },
+  { id: 'pad2', keyLabel: '2', name: 'Numb Synth', source: require('../../assets/sounds/numetal/nm_synth_melody.wav') },
+  { id: 'pad3', keyLabel: '3', name: 'Clean Arp', source: require('../../assets/sounds/numetal/nm_clean_arp.wav') },
+  { id: 'pad4', keyLabel: '4', name: 'String Riff', source: require('../../assets/sounds/numetal/nm_string_riff.wav') },
+  { id: 'pad5', keyLabel: 'Q', name: 'Drop D Riff', source: require('../../assets/sounds/numetal/nm_drop_riff.wav') },
+  { id: 'pad6', keyLabel: 'W', name: 'Power Dm', source: require('../../assets/sounds/numetal/nm_power_dm.wav') },
+  { id: 'pad7', keyLabel: 'E', name: 'Power Bb', source: require('../../assets/sounds/numetal/nm_power_bb.wav') },
+  { id: 'pad8', keyLabel: 'R', name: 'Piano Chord', source: require('../../assets/sounds/numetal/nm_piano.wav') },
+  { id: 'pad9', keyLabel: 'A', name: 'Drop Bass', source: require('../../assets/sounds/numetal/nm_sub_bass.wav') },
   { id: 'pad10', keyLabel: 'S', name: 'Open Hat', source: require('../../assets/sounds/numetal/nm_open_hat.wav') },
-  { id: 'pad11', keyLabel: 'D', name: 'China Crash', source: require('../../assets/sounds/numetal/nm_china.wav') },
-  { id: 'pad12', keyLabel: 'F', name: 'DJ Scratch', source: require('../../assets/sounds/numetal/nm_scratch.wav') },
+  { id: 'pad11', keyLabel: 'D', name: 'Rock Crash', source: require('../../assets/sounds/numetal/nm_china.wav') },
+  { id: 'pad12', keyLabel: 'F', name: 'Rock Tom', source: require('../../assets/sounds/numetal/nm_tom.wav') },
   { id: 'pad13', keyLabel: 'Z', name: 'Nu Kick', source: require('../../assets/sounds/numetal/nm_kick.wav') },
   { id: 'pad14', keyLabel: 'X', name: 'Closed Hat', source: require('../../assets/sounds/numetal/nm_closed_hat.wav') },
   { id: 'pad15', keyLabel: 'C', name: 'Crack Snare', source: require('../../assets/sounds/numetal/nm_snare.wav') },
-  { id: 'pad16', keyLabel: 'V', name: 'Metal Slam', source: require('../../assets/sounds/numetal/nm_industrial.wav') },
+  { id: 'pad16', keyLabel: 'V', name: 'Stomp Snare', source: require('../../assets/sounds/numetal/nm_stomp_snare.wav') },
 ];
 
 export const CUSTOM_PADS: PadConfig[] = ORIGINAL_PADS.map((p) => ({
@@ -254,7 +254,7 @@ export const SOUND_KITS: SoundKit[] = [
   {
     id: 'numetal',
     name: 'Nu Metal 2000s',
-    subtitle: 'Drop D Guitars, Crack Snare, Scratch & Piano',
+    subtitle: 'Melodic Piano, Drop D Guitars & Studio Drums',
     palette: [
       ['#450a0a', '#7f1d1d', '#b91c1c', '#ef4444'],
       ['#431407', '#7c2d12', '#c2410c', '#f97316'],
