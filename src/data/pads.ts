@@ -142,6 +142,25 @@ export const TECHNO_PADS: PadConfig[] = [
   { id: 'pad16', keyLabel: 'V', name: '909 Clap', source: require('../../assets/sounds/techno/tec_clap.wav') },
 ];
 
+export const NUMETAL_PADS: PadConfig[] = [
+  { id: 'pad1', keyLabel: '1', name: 'Drop Bass', source: require('../../assets/sounds/numetal/nm_sub_bass.wav') },
+  { id: 'pad2', keyLabel: '2', name: 'Rewind FX', source: require('../../assets/sounds/numetal/nm_rewind_fx.wav') },
+  { id: 'pad3', keyLabel: '3', name: 'Glitch FX', source: require('../../assets/sounds/numetal/nm_glitch.wav') },
+  { id: 'pad4', keyLabel: '4', name: 'Dark Pad', source: require('../../assets/sounds/numetal/nm_dark_pad.wav') },
+  { id: 'pad5', keyLabel: 'Q', name: 'Drop D Chug', source: require('../../assets/sounds/numetal/nm_drop_riff.wav') },
+  { id: 'pad6', keyLabel: 'W', name: 'Power Chord', source: require('../../assets/sounds/numetal/nm_power_chord.wav') },
+  { id: 'pad7', keyLabel: 'E', name: 'Nu Piano', source: require('../../assets/sounds/numetal/nm_piano.wav') },
+  { id: 'pad8', keyLabel: 'R', name: 'Nu Synth', source: require('../../assets/sounds/numetal/nm_synth_lead.wav') },
+  { id: 'pad9', keyLabel: 'A', name: 'Rack Tom', source: require('../../assets/sounds/numetal/nm_tom.wav') },
+  { id: 'pad10', keyLabel: 'S', name: 'Open Hat', source: require('../../assets/sounds/numetal/nm_open_hat.wav') },
+  { id: 'pad11', keyLabel: 'D', name: 'China Crash', source: require('../../assets/sounds/numetal/nm_china.wav') },
+  { id: 'pad12', keyLabel: 'F', name: 'DJ Scratch', source: require('../../assets/sounds/numetal/nm_scratch.wav') },
+  { id: 'pad13', keyLabel: 'Z', name: 'Nu Kick', source: require('../../assets/sounds/numetal/nm_kick.wav') },
+  { id: 'pad14', keyLabel: 'X', name: 'Closed Hat', source: require('../../assets/sounds/numetal/nm_closed_hat.wav') },
+  { id: 'pad15', keyLabel: 'C', name: 'Crack Snare', source: require('../../assets/sounds/numetal/nm_snare.wav') },
+  { id: 'pad16', keyLabel: 'V', name: 'Metal Slam', source: require('../../assets/sounds/numetal/nm_industrial.wav') },
+];
+
 export const CUSTOM_PADS: PadConfig[] = ORIGINAL_PADS.map((p) => ({
   id: p.id,
   keyLabel: p.keyLabel,
@@ -156,6 +175,7 @@ export const ALL_LIBRARY_SOUNDS: LibrarySound[] = [
   ...HIPHOP_PADS.map((p) => ({ key: `hiphop:${p.id}`, kitName: 'Hip Hop', name: p.name, source: p.source })),
   ...FUNNY_PADS.map((p) => ({ key: `funny:${p.id}`, kitName: 'Graciosos', name: p.name, source: p.source })),
   ...TECHNO_PADS.map((p) => ({ key: `techno:${p.id}`, kitName: 'Tecno', name: p.name, source: p.source })),
+  ...NUMETAL_PADS.map((p) => ({ key: `numetal:${p.id}`, kitName: 'Nu Metal 2000s', name: p.name, source: p.source })),
 ];
 
 export const SOUND_KITS: SoundKit[] = [
@@ -230,6 +250,18 @@ export const SOUND_KITS: SoundKit[] = [
       ['#450a0a', '#7f1d1d', '#b91c1c', '#ef4444'],
     ],
     pads: TECHNO_PADS,
+  },
+  {
+    id: 'numetal',
+    name: 'Nu Metal 2000s',
+    subtitle: 'Drop D Guitars, Crack Snare, Scratch & Piano',
+    palette: [
+      ['#450a0a', '#7f1d1d', '#b91c1c', '#ef4444'],
+      ['#431407', '#7c2d12', '#c2410c', '#f97316'],
+      ['#0f172a', '#1e293b', '#334155', '#64748b'],
+      ['#14532d', '#15803d', '#22c55e', '#4ade80'],
+    ],
+    pads: NUMETAL_PADS,
   },
   {
     id: 'custom',
